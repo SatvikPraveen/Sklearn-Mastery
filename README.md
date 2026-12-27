@@ -255,3 +255,7 @@ button from it).
 ## License
 
 MIT © Satvik Praveen
+
+---
+
+If this was useful, a star helps others find it.
